@@ -101,3 +101,9 @@ func ApprovedCapability(name string) bool {
 func usageCapabilitySet() map[string]bool {
 	return usageApproved
 }
+
+// ApprovedSet returns the shared approved capability list as a set: the one
+// membership map a recorder's config needs. "other" is always in it.
+func ApprovedSet() map[string]bool {
+	return usageApproved
+}
